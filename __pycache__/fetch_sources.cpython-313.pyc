@@ -1,0 +1,34 @@
+?
+    6k€  ?                   ?  ? S SK r S SKrS SKr\ R                  R	                  \ R                  R                  \5      5      r\ R                  R                  \S5      r	\ R                  R                  \S5      r
+SS0rS rS r
+S rS	 rS
+ r\S:X  a  \" 5         gg)?    Nzsources.txtz
+tvlist.txtz
+User-Agentz/Mozilla/5.0 (compatible; IPTVSourceFetcher/1.0)c                 螈   ? [         R                  " U [        SS9nUR                  5         UR                  =(       d    SUl        UR                  $ )N?   )?headers?timeout?utf-8)?requests?get?HEADERS?raise_for_status?apparent_encoding?encoding?text)?url?resps     贎C:/Users/wujb1976/WorkBuddy/2026-11-27-18-09-52/fetch_sources.py?fetchr      s<   € ????癰?9€D??????*?*?5╣€D凪?????    c                 筻  ? / nS nU R                  5        H?  nUR                  5       nU(       d  M  UR                  S5      (       a>  SU;   a#  UR                  SS5      S   R                  5       OUSS  R                  5       nMp  UR                  S5      (       a  M?  U(       aD  UR	                  5       R                  S5      (       a   UR                  X$R                  5       45        S nM?     U$ )Nz#EXTINF:?,?   ?   ?#?zhttp://zhttps://)?splitlines?strip?startswith?split?lower?append)r   ?channels?pending_name?raw?lines        r   ?parse_m3ur$      s?   € ?€H?€L???? ??弝墆媨????????&?&???籏???燾??-╝?0?6?6?8萒蠷S蠷T萖蟐蒦覯]圠?????????楧烰橨汱?3?3?K?L?L?廜塐榎????8?9??? !? €Or   c                 篝  ? U R                  5       n U (       a  U R                  S5      (       a  g [        R                  " SU 5      nU(       aC  U S UR	                  5        R                  5       nXR	                  S5      S  R                  5       nO;SU ;   a4  U R                  SS5      u  p#UR                  5       UR                  5       p2Og U(       a$  UR
+                  5       R                  S5      (       d  g X#4$ )Nr   z,\s*(https?://)r   r   r   )r   r   ?re?search?startr   r   )r#   ?m?namer   s       r   ?parse_txt_liner+   '   s?   € ????€D??????'?'??
+???$燿?+€A??怞怮梂慦揧??%?%?'?????????%?%?'?????桱慗榮燗?&???桱慗揕????塩??恠梱憏搟?-?-?E?F?F????r   c                 髠   ? / nU R                  5        H(  n[        U5      nU(       d  M  UR                  U5        M*     U$ )N)r   r+   r   )r   r    r#   ?items       r   ?parse_txtr.   :   s:   € ?€H????!??榙?#????廜塐楧?!? "? €Or   c                  驚  ? [        5       n / n[        [        SSS9 nU H?  nUR                  5       nU(       a  UR	                  S5      (       a  M2  [        SU S35         [
+        U5      nSUS S	 ;   a  [        U5      nO[        U5      nS
+nU H6  u  p歑?nX?   a  M  U R                  U5        UR                  U5        US-
+  nM8     [        S[        U5       S
+U S[        U5       S35        M?     S S S 5        [        [        SSS9 nU H  u  p歎R                  U	 SU
+ S35        M     S S S 5        [        S[         S[        U5       S35        g ! [         a  n[        SU 35         S nAGMW  S nAff = f! , (       d  f       N? f! , (       d  f       Nf= f)N?rz	utf-8-sig)r
+   r   u   鎷夊彇 z ...u     澶辫触锛歾#EXTM3Ui?  r   r   u	     鏈夋晥 u    鏉★紝鏂板 u    鏉★紝绱 u    鏉≮wr   r   ?
+u
+   宸插啓鍏?u   锛屽叡 )?set?open?SOURCES_FILEr   r   ?printr   ?Exceptionr$   r.   ?addr   ?len?OUTPUT_FILE?write)?seenr    ?fr#   r   r   ?exc?items?addedr*   ?stream_url?keys               r   ?mainrC   C   s?  € ??€D?€H?
+宭楥??6??圖????圕??????-?-??怗楥???%?&?
+?楽搝?? 楧??楯?&?!????!????圗?)? ???(??????????????$????? %*? 
+怚渃?沯榎??皐竛蘏蠶Y薦萇衃_?`?a? ? 
+7? 
+宬???1癚?(?圖?
+廏塆恡恌楢榡榎??,?-? !)? 
+2? 
+圝攞恗??▁????>??) ? 
+??燙??)?*?
+ 
+7?62 
+2?1鷖C   淎E>?E?B	E>?#F?
+E;?E6?E>?E;?E>?
+F?
+F?__main__)?osr&   r   ?path?dirname?abspath?__file__?BASE_DIR?joinr5   r:   r
+   r   r$   r+   r.   rC   ?__name__? r   r   ?<module>rN      s?   ?? 	? 	? ?
+???????????4?5€?弚墂弢墊楬爉?4€?廹塯弆塴?燶?2€? ?C?€????? @餏 坺??匜? r   
