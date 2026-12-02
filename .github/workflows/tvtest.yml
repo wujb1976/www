@@ -33,8 +33,8 @@ jobs:
       
       - name: 提交更改
         run: |
-          git config --local user.email "772109739@qq.com"
-          git config --local user.name "canghaixiao"
+          git config --local user.email "wujb1976@126.com"
+          git config --local user.name "wujb1976"
           git add .
           if ! git diff --cached --quiet -- '*.txt'; then
             git commit -m "Add generated file" -- '*.txt'
