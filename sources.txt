@@ -1,0 +1,11 @@
+# 每行一个公开直播源订阅地址；# 开头的行为注释
+# iptv-org 中国频道（官方公开合集）
+https://iptv-org.github.io/iptv/countries/cn.m3u
+# iptv-org 中文频道（官方公开合集）
+https://iptv-org.github.io/iptv/languages/zho.m3u
+# zbds 国内源（TXT，工作流约每 6 小时更新）
+https://live.zbds.top/tv/iptv4.txt
+# Alan08Xb 中国大陆（每日两次采集+测速+去重）
+https://raw.githubusercontent.com/Alan08Xb/IPTV-sources/main/output/china.m3u
+# 全球免费频道（量大，需要时取消下面这行的注释）
+# https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
