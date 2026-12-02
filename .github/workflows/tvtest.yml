@@ -1,0 +1,46 @@
+name: itvlist
+
+on:
+  push:
+  schedule:
+    - cron: '0 22 * * *'
+  
+   
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    #runs-on: ubuntu-22.04@20240422.1.0
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+    
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.3'
+
+      - name: Install dependencies
+        #run: pip install selenium==4.19.0 requests==2.31.0 futures==3.0.5 eventlet==0.36.1
+        run: pip install selenium requests futures eventlet
+
+      - name: 拉取公开直播源
+        run: python ${{ github.workspace }}/fetch_sources.py
+
+      - name: Run itv_all
+        run: python ${{ github.workspace }}/tvtest.py
+      
+      - name: 提交更改
+        run: |
+          git config --local user.email "772109739@qq.com"
+          git config --local user.name "canghaixiao"
+          git add .
+          if ! git diff --cached --quiet -- '*.txt'; then
+            git commit -m "Add generated file" -- '*.txt'
+          fi
+          if ! git diff --cached --quiet -- '*.m3u'; then
+            git commit -m "Add generated file" -- '*.m3u'
+          fi
+          #git pull --rebase
+          git push -f
