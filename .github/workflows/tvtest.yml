@@ -4,8 +4,7 @@ on:
   push:
   schedule:
     - cron: '0 22 * * *'
-  
-   
+  workflow_dispatch: # 支持手动触发调试   
 
 jobs:
   build:
